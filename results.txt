@@ -1,0 +1,10 @@
+10 - 2 * 4 = 2
+12 * 3 + 6 = 42
+
+10 / 2 - 1 = 4.0
+(5 + 7) * 2 = 24
+100 / 0 = Error: ZeroDivisionError('division by zero')
+invalid expression = Error: SyntaxError('invalid syntax', ('<string>', 1, 9, 'invalid expression', 1, 19))
+
+
+1 + 1 = 2
